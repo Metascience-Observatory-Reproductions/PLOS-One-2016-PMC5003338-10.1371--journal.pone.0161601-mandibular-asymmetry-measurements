@@ -1,0 +1,84 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,Raw Data---Clinical measurement.xlsx [ANB angle] B17,-3.4,floor,-3.3521251167835593,-4.79e-02,1
+F1B1,1,Raw Data---Clinical measurement.xlsx [ANB angle] B18,-6.2,floor,-6.192275921487743,-7.72e-03,1
+F1B1,2,Raw Data---Clinical measurement.xlsx [ANB angle] B19,-4.9,floor,-4.864502190179599,-3.55e-02,1
+F1B1,3,Raw Data---Clinical measurement.xlsx [ANB angle] B20,-3.4,floor,-3.355598135246092,-4.44e-02,1
+F1B1,4,Raw Data---Clinical measurement.xlsx [ANB angle] B21,-6.0,floor,-5.986547322451037,-1.35e-02,1
+F1B1,5,Raw Data---Clinical measurement.xlsx [ANB angle] B22,-6.1,floor,-6.032713984589313,-6.73e-02,1
+F1B1,6,Raw Data---Clinical measurement.xlsx [ANB angle] B23,-1.4,floor,-1.3935578393616974,-6.44e-03,1
+F1B1,7,Raw Data---Clinical measurement.xlsx [ANB angle] B24,-3.4,floor,-3.393112350856738,-6.89e-03,1
+F1B1,8,Raw Data---Clinical measurement.xlsx [ANB angle] B25,-6.1,floor,-6.020807303082783,-7.92e-02,1
+F1B1,9,Raw Data---Clinical measurement.xlsx [ANB angle] B26,-4.0,floor,-3.967012599009186,-3.30e-02,1
+F1B1,10,Raw Data---Clinical measurement.xlsx [ANB angle] B27,-5.9,floor,-5.884144972192546,-1.59e-02,1
+F1B1,11,Raw Data---Clinical measurement.xlsx [ANB angle] B28,-3.9,floor,-3.85881846323611,-4.12e-02,1
+F1B1,12,Raw Data---Clinical measurement.xlsx [ANB angle] B29,-2.6,floor,-2.509886769970488,-9.01e-02,1
+F1B1,13,Raw Data---Clinical measurement.xlsx [ANB angle] B30,-8.3,floor,-8.248579770334416,-5.14e-02,1
+F1B1,14,Raw Data---Clinical measurement.xlsx [ANB angle] B31,-3.3,floor,-3.2451791688961515,-5.48e-02,1
+F1B1,15,Raw Data---Clinical measurement.xlsx [ANB angle] B32,-2.5,floor,-2.429861216742228,-7.01e-02,1
+F1B1,16,Raw Data---Clinical measurement.xlsx [ANB angle] B33,-5.2,floor,-5.1098044857778255,-9.02e-02,1
+F1B1,17,Raw Data---Clinical measurement.xlsx [ANB angle] B34,-1.9,floor,-1.8821122507750014,-1.79e-02,1
+F1B1,18,Raw Data---Clinical measurement.xlsx [ANB angle] B35,-5.0,floor,-4.904763723017756,-9.52e-02,1
+F1B1,19,Raw Data---Clinical measurement.xlsx [ANB angle] B36,-7.6,floor,-7.550527400858996,-4.95e-02,1
+F2B1,0,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C2,1.0,floor,1.0386209356084848,-3.86e-02,1
+F2B1,1,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C3,0.6,floor,0.6130110877599916,-1.30e-02,1
+F2B1,2,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C4,1.0,floor,1.0784652154423444,-7.85e-02,1
+F2B1,3,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C5,0.8,floor,0.8426274435121813,-4.26e-02,1
+F2B1,4,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C6,1.0,floor,1.0522350254481143,-5.22e-02,1
+F2B1,5,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C7,0.7,floor,0.7380841204130937,-3.81e-02,1
+F2B1,6,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C8,0.5,floor,0.5029552213155752,-2.96e-03,1
+F2B1,7,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C9,0.2,floor,0.255580278526366,-5.56e-02,1
+F2B1,8,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C10,0.7,floor,0.7466466987711682,-4.66e-02,1
+F2B1,9,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C11,0.9,floor,0.9455654105563001,-4.56e-02,1
+F2B1,10,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C12,0.6,floor,0.6122235607496818,-1.22e-02,1
+F2B1,11,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C13,0.5,floor,0.5377640750534423,-3.78e-02,1
+F2B1,12,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C14,0.6,floor,0.6074074554159661,-7.41e-03,1
+F2B1,13,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C15,0.3,floor,0.37102200954235837,-7.10e-02,1
+F2B1,14,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C16,0.5,floor,0.5520970554050648,-5.21e-02,1
+F2B1,15,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C17,0.6,floor,0.6457781930754887,-4.58e-02,1
+F2B1,16,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C18,0.7,floor,0.7137523317141115,-1.38e-02,1
+F2B1,17,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C19,0.6,floor,0.6808650639933002,-8.09e-02,1
+F2B1,18,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C20,0.8,floor,0.8834005582195708,-8.34e-02,1
+F2B1,19,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C21,0.7,floor,0.7327953081324611,-3.28e-02,1
+F2B1,20,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C22,1.2,floor,1.2442046350841127,-4.42e-02,1
+F2B1,21,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C23,0.7,floor,0.793607148498782,-9.36e-02,1
+F2B1,22,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C24,1.2,floor,1.241348131517256,-4.13e-02,1
+F2B1,23,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C25,0.4,floor,0.4830635561288745,-8.31e-02,1
+F2B1,24,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C26,0.8,floor,0.8579641113248677,-5.80e-02,1
+F2B1,25,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C27,0.6,floor,0.6219247414881649,-2.19e-02,1
+F2B1,26,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C28,0.8,floor,0.8800427526425889,-8.00e-02,1
+F2B1,27,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C29,0.8,floor,0.8781792386946258,-7.82e-02,1
+F2B1,28,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C30,0.0,floor,0.04419351617552936,-4.42e-02,1
+F2B1,29,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C31,0.3,floor,0.3018870551439127,-1.89e-03,1
+F2B1,30,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C32,0.2,floor,0.26769592070832565,-6.77e-02,1
+F2B1,31,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C33,0.8,floor,0.8205533491119444,-2.06e-02,1
+F2B1,32,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C34,1.1,floor,1.1410603842545557,-4.11e-02,1
+F2B1,33,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C35,0.6,floor,0.6019557313642281,-1.96e-03,1
+F2B1,34,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C36,0.9,floor,0.9436969013922387,-4.37e-02,1
+F2B1,35,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C37,0.8,floor,0.8636620310578347,-6.37e-02,1
+F2B1,36,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C38,0.3,floor,0.38451030714374546,-8.45e-02,1
+F2B1,37,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C39,0.8,floor,0.8192400987385926,-1.92e-02,1
+F2B1,38,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C40,0.4,floor,0.4744315783954325,-7.44e-02,1
+F2B1,39,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C41,1.1,floor,1.1548800689937857,-5.49e-02,1
+F2B1,40,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C42,0.6,floor,0.6902300472416557,-9.02e-02,1
+F2B1,41,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C43,1.1,floor,1.1907998971834877,-9.08e-02,1
+F2B1,42,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C44,0.5,floor,0.5724824528169907,-7.25e-02,1
+F2B1,43,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C45,0.8,floor,0.8768300100154661,-7.68e-02,1
+F2B1,44,Raw Data---Clinical measurement.xlsx [Deviation of dental midline] C46,0.6,floor,0.6811626322845025,-8.12e-02,1
+F3B1,0,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C25,3482.2000000000003,round,3482.186226635085,1.38e-02,1
+F3B1,1,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C26,3166.7,round,3166.681937872478,1.81e-02,1
+F3B1,2,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C27,3316.5,round,3316.5396325480287,-3.96e-02,1
+F3B1,3,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C28,3252.7,round,3252.683653336003,1.63e-02,1
+F3B1,4,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C29,3935.1000000000004,round,3935.0914448004087,8.56e-03,1
+F3B1,5,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C30,3341.8999999999996,round,3341.8796237066213,2.04e-02,1
+F3B1,6,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C31,3614.6000000000004,round,3614.615356740797,-1.54e-02,1
+F3B1,7,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C32,3426.5,round,3426.5162978823473,-1.63e-02,1
+F3B1,8,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] C33,3642.7,round,3642.722085084144,-2.21e-02,1
+F3B2,0,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G25,1667.0,round,1666.988797169855,1.12e-02,1
+F3B2,1,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G26,1963.1000000000001,round,1963.092104036455,7.90e-03,1
+F3B2,2,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G27,2300.7999999999997,round,2300.789270120576,1.07e-02,1
+F3B2,3,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G28,1999.7,round,1999.6695549280216,3.04e-02,1
+F3B2,4,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G29,1988.3,round,1988.274722697923,2.53e-02,1
+F3B2,5,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G30,1833.1999999999998,round,1833.1661774606523,3.38e-02,1
+F3B2,6,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G31,1973.8,round,1973.837253997536,-3.73e-02,1
+F3B2,7,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G32,2026.5,round,2026.4694025248953,3.06e-02,1
+F3B2,8,Raw Data---volume measurement.xlsx [Postsurgical volume measurement] G33,2065.3,round,2065.277511481789,2.25e-02,1

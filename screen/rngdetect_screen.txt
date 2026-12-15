@@ -1,0 +1,9 @@
+rngdetect screen (CPU, matchers ordered/sorted/trend, no --deep), run 2026-12-15 on the two workbooks
+of S1 Raw measurement data that the corpus screen did not read. Index includes matlab:normal (MATLAB rng default/seed streams).
+
+Raw Data---Transversal discrepancy.xlsx: rngdetect 0.6.1, 6 columns screened, 0 hits, 49 s
+Raw Data---Vertical discrepancy.xlsx: rngdetect 0.6.1, 6 columns screened, 0 hits, 50 s
+
+The whole-column matchers find no hit in these workbooks: most of their columns have many cells that
+differ from the draws by whole units, and the transversal columns are sorted. window_search.py, which counts
+matching cells per 45-draw window, finds the blocks listed in replay.py (see window_search.txt).

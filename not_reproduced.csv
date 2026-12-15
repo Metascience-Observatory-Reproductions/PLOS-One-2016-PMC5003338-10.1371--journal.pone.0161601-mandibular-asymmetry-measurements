@@ -1,0 +1,264 @@
+block,workbook,sheet,cell,header,patient_ID,draw,published,generated,diff,printed_as,published_minus_printed
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B3, Virtual Me point correction group,2,361,2.8,2.975110052776893,-1.75e-01,2.9,-0.10
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B9, Virtual Me point correction group,8,367,2.1,2.0430272540398686,5.70e-02,2,+0.10
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B12, Virtual Me point correction group,11,370,2.6,1.6306049255136408,9.69e-01,1.6,+1.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B20, Virtual Me point correction group,19,378,2.2,1.2641408574956967,9.36e-01,1.2,+1.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B21, Virtual Me point correction group,20,379,3.1,4.135975908245479,-1.04e+00,4.1,-1.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B22, Virtual Me point correction group,21,380,3.5,5.524461144939368,-2.02e+00,5.5,-2.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B27, Virtual Me point correction group,26,385,3.9,4.97786546049586,-1.08e+00,4.9,-1.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B38, Virtual Me point correction group,37,396,2.4,1.4011359158273897,9.99e-01,1.4,+1.00
+C1,Raw Data---Clinical measurement.xlsx,Deviation of dental midline,B44, Virtual Me point correction group,43,402,2.6,1.6168789774841013,9.83e-01,1.6,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B2, Virtual Me point correction group,1,451,4.7,1.7692574979274922,2.93e+00,1.7,+3.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B3, Virtual Me point correction group,2,452,7.2,3.225015863909329,3.97e+00,3.2,+4.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B6, Virtual Me point correction group,5,455,4.3,3.033775196566185,1.27e+00,3,+1.30
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B7, Virtual Me point correction group,6,456,5.7,3.7230700455860064,1.98e+00,3.7,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B9, Virtual Me point correction group,8,458,5.2,3.2097733908305592,1.99e+00,3.2,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B11, Virtual Me point correction group,10,460,4.7,3.703006690583522,9.97e-01,3.7,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B12, Virtual Me point correction group,11,461,6.1,7.132407668726952,-1.03e+00,7.1,-1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B13, Virtual Me point correction group,12,462,7.3,3.088187248965642,4.21e+00,3,+4.30
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B15, Virtual Me point correction group,14,464,4.4,2.4705628135234607,1.93e+00,2.4,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B16, Virtual Me point correction group,15,465,4.5,3.5869164245952962,9.13e-01,3.5,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B17, Virtual Me point correction group,16,466,5.7,3.769449558984875,1.93e+00,3.7,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B21, Virtual Me point correction group,20,470,4.8,4.077701077916593,7.22e-01,4,+0.80
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B23, Virtual Me point correction group,22,472,6.7,5.718441789019403,9.82e-01,5.7,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B27, Virtual Me point correction group,26,476,5.2,3.2182533633078685,1.98e+00,3.2,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B29, Virtual Me point correction group,28,478,6.6,3.679918181262312,2.92e+00,3.6,+3.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B30, Virtual Me point correction group,29,479,4.7,3.7545141260733637,9.45e-01,3.7,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B32, Virtual Me point correction group,31,481,7.1,4.169495142192148,2.93e+00,4.1,+3.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B35, Virtual Me point correction group,34,484,7.6,6.065565898027327,1.53e+00,6,+1.60
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B38, Virtual Me point correction group,37,487,6.2,4.266377893574374,1.93e+00,4.2,+2.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B41, Virtual Me point correction group,40,490,4.7,3.7363876995550824,9.64e-01,3.7,+1.00
+C3,Raw Data---Clinical measurement.xlsx,Deviation of Me point,B46, Virtual Me point correction group,45,495,4.7,3.748019577366355,9.52e-01,3.7,+1.00
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C6,Post-surgical group,5,500,0.5,1.5440750126593743,-1.04e+00,1.5,-1.00
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C13,Post-surgical group,12,507,0.5,3.5511346594694064,-3.05e+00,3.5,-3.00
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C27,Post-surgical group,26,521,0,-0.030268161398339766,3.03e-02,-0.1,+0.10
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C31,Post-surgical group,30,525,1,1.624835640086304,-6.25e-01,1.6,-0.60
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C35,Post-surgical group,34,529,1.5,1.7650667708033707,-2.65e-01,1.7,-0.20
+C4,Raw Data---Clinical measurement.xlsx,Deviation of Me point,C37,Post-surgical group,36,531,1.5,1.6490316465917656,-1.49e-01,1.6,-0.10
+C5,Raw Data---Clinical measurement.xlsx,ANB angle,B16, Virtual Me point correction group,15,555,-6,-6.210078223263433,2.10e-01,-6.3,+0.30
+C5,Raw Data---Clinical measurement.xlsx,ANB angle,B37, Virtual Me point correction group,36,576,-7.4,-9.367639129785752,1.97e+00,-9.4,+2.00
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C7,Post-surgical group,6,591,1.6,1.5999512695982547,4.87e-05,1.5,+0.10
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C8,Post-surgical group,7,592,2.8,3.896224131747685,-1.10e+00,3.8,-1.00
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C11,Post-surgical group,10,595,3,3.9259548353520053,-9.26e-01,3.9,-0.90
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C15,Post-surgical group,14,599,2.3,4.355912990053406,-2.06e+00,4.3,-2.00
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C20,Post-surgical group,19,604,3.2,5.152001981412441,-1.95e+00,5.1,-1.90
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C25,Post-surgical group,24,609,3,4.707400168515463,-1.71e+00,4.7,-1.70
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C29,Post-surgical group,28,613,3,3.4500441463089584,-4.50e-01,3.4,-0.40
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C31,Post-surgical group,30,615,2.5,2.9667120133848317,-4.67e-01,2.9,-0.40
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C32,Post-surgical group,31,616,3.5,3.8126582047515383,-3.13e-01,3.8,-0.30
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C35,Post-surgical group,34,619,2.6,5.658314377121066,-3.06e+00,5.6,-3.00
+C6,Raw Data---Clinical measurement.xlsx,ANB angle,C36,Post-surgical group,35,620,3,3.9858986730334074,-9.86e-01,3.9,-0.90
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B8,Elongation SP,7,141,84.7,78.69002282516954,6.01e+00,78.7,+6.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B9,Elongation SP,8,142,82.2,71.24893815776605,1.10e+01,71.2,+11.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B11,Elongation SP,10,144,76.8,75.84316744216189,9.57e-01,75.8,+1.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B12,Elongation SP,11,145,78.1,75.10396847416348,3.00e+00,75.1,+3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B13,Elongation SP,12,146,76.2,74.21799172168,1.98e+00,74.2,+2.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B14,Elongation SP,13,147,78.3,77.33221445342006,9.68e-01,77.3,+1.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B15,Elongation SP,14,148,72,69.9868213205847,2.01e+00,70,+2.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B17,Elongation SP,16,150,85.6,82.60030050727728,3.00e+00,82.6,+3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B18,Elongation SP,17,151,80.9,79.89986074178731,1.00e+00,79.9,+1.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B24,Elongation SP,23,157,81.8,86.75692884213328,-4.96e+00,86.8,-5.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B26,Elongation SP,25,159,80.1,77.054854846396,3.05e+00,77.1,+3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B30,Elongation SP,29,163,78.6,92.62999846059157,-1.40e+01,92.6,-14.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B32,Elongation SP,31,165,82.5,81.53767579619127,9.62e-01,81.5,+1.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B35,Elongation SP,34,168,76.1,79.11732942884275,-3.02e+00,79.1,-3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B36,Elongation SP,35,169,74,83.95708030814315,-9.96e+00,84,-10.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B37,Elongation SP,36,170,78.3,73.33997789342378,4.96e+00,73.3,+5.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B38,Elongation SP,37,171,78.4,68.35066422097461,1.00e+01,68.4,+10.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B39,Elongation SP,38,172,76.8,72.7545135358063,4.05e+00,72.8,+4.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B40,Elongation SP,39,173,78.7,81.66755416532904,-2.97e+00,81.7,-3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B41,Elongation SP,40,174,76,81.95676802216451,-5.96e+00,82,-6.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B42,Elongation SP,41,175,85.3,82.2583970946412,3.04e+00,82.3,+3.00
+V1,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,B43,Elongation SP,42,176,84.3,79.3485767342714,4.95e+00,79.3,+5.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C2,Normal SP,1,181,78.25,80.22011822577734,-1.97e+00,80.25,-2.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C4,Normal SP,3,183,82.15,77.06045224414382,5.09e+00,77.15,+5.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C6,Normal SP,5,185,77.65,82.55636261401983,-4.91e+00,82.65,-5.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C7,Normal SP,6,186,76.95,73.92944526693918,3.02e+00,73.95,+3.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C10,Normal SP,9,189,77.15,78.12853778582925,-9.79e-01,78.15,-1.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C11,Normal SP,10,190,75.65,77.61911520840499,-1.97e+00,77.65,-2.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C13,Normal SP,12,192,74.45,77.18756951459304,-2.74e+00,77.25,-2.80
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C15,Normal SP,14,194,70.65,78.6051614233951,-7.96e+00,78.65,-8.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C16,Normal SP,15,195,82.75,81.70425116084638,1.05e+00,81.75,+1.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C20,Normal SP,19,199,74.95,80.9007614283505,-5.95e+00,80.95,-6.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C21,Normal SP,20,200,84.15,79.13290905200576,5.02e+00,79.15,+5.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C23,Normal SP,22,202,75.25,82.1968873245241,-6.95e+00,82.25,-7.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C26,Normal SP,25,205,79.55,80.46098534209939,-9.11e-01,80.55,-1.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C31,Normal SP,30,210,86.35,76.27195449276472,1.01e+01,76.35,+10.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C32,Normal SP,31,211,82.15,85.12841437865274,-2.98e+00,85.15,-3.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C33,Normal SP,32,212,72.95,74.89708261535993,-1.95e+00,74.95,-2.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C34,Normal SP,33,213,75.55,76.46473979955952,-9.15e-01,76.55,-1.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C39,Normal SP,38,218,76.55,84.52029005769639,-7.97e+00,84.55,-8.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C45,Normal SP,44,224,75.45,72.37536118408111,3.07e+00,72.45,+3.00
+V2,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,C46,Normal SP,45,225,78.65,76.62148873421206,2.03e+00,76.65,+2.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D2,Elongation MB,1,226,79.4,76.37623585710092,3.02e+00,76.4,+3.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D3,Elongation MB,2,227,79.1,78.10427301572615,9.96e-01,78.1,+1.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D8,Elongation MB,7,232,77.2,73.20815631067428,3.99e+00,73.2,+4.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D9,Elongation MB,8,233,75,74.03557562423835,9.64e-01,74,+1.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D13,Elongation MB,12,237,74.9,64.88329063438343,1.00e+01,64.9,+10.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D16,Elongation MB,15,240,75.7,72.733194404061,2.97e+00,72.7,+3.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D17,Elongation MB,16,241,75.7,80.73491265068495,-5.03e+00,80.7,-5.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D21,Elongation MB,20,245,75.7,70.73977594339709,4.96e+00,70.7,+5.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D33,Elongation MB,32,257,78,67.96658411801522,1.00e+01,68,+10.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D37,Elongation MB,36,261,78.3,70.34334210005176,7.96e+00,70.3,+8.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D39,Elongation MB,38,263,78.9,75.88774334493877,3.01e+00,75.9,+3.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D41,Elongation MB,40,265,76.3,70.31919720859811,5.98e+00,70.3,+6.00
+V3,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,D43,Elongation MB,42,267,74.1,72.14861120130216,1.95e+00,72.1,+2.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E2,Normal MB,1,271,77.8,79.83053401694704,-2.03e+00,79.8,-2.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E6,Normal MB,5,275,75.7,71.72248877438311,3.98e+00,71.7,+4.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E8,Normal MB,7,277,75.2,79.19930373397483,-4.00e+00,79.2,-4.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E9,Normal MB,8,278,74.5,75.500199396301,-1.00e+00,75.5,-1.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E10,Normal MB,9,279,73.3,75.28032434156238,-1.98e+00,75.3,-2.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E11,Normal MB,10,280,72.1,79.14450906261544,-7.04e+00,79.1,-7.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E12,Normal MB,11,281,74.9,77.87833478963621,-2.98e+00,77.9,-3.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E13,Normal MB,12,282,73.9,76.90080469549814,-3.00e+00,76.9,-3.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E14,Normal MB,13,283,75.5,80.50100491321999,-5.00e+00,80.5,-5.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E16,Normal MB,15,285,75.5,76.45905302823432,-9.59e-01,76.5,-1.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E19,Normal MB,18,288,76.3,80.26840748212508,-3.97e+00,80.3,-4.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E22,Normal MB,21,291,76.7,67.70461129240441,9.00e+00,67.7,+9.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E27,Normal MB,26,296,72.6,65.55486431718687,7.05e+00,65.6,+7.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E29,Normal MB,28,298,73.7,66.7302603201364,6.97e+00,66.7,+7.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E30,Normal MB,29,299,75.2,66.22287877342679,8.98e+00,66.2,+9.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E32,Normal MB,31,301,83.7,71.70607606571798,1.20e+01,71.7,+12.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E39,Normal MB,38,308,71.8,78.80427999387969,-7.00e+00,78.8,-7.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E41,Normal MB,40,310,73.1,79.0915537039403,-5.99e+00,79.1,-6.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E44,Normal MB,43,313,75.5,79.53109362122176,-4.03e+00,79.5,-4.00
+V4,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,E45,Normal MB,44,314,74,67.005378150337,6.99e+00,67,+7.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F2,Elongation MA,1,361,76.9,72.87555026388446,4.02e+00,72.9,+4.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F3,Elongation MA,2,362,74.9,80.89479245752017,-5.99e+00,80.9,-6.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F5,Elongation MA,4,364,76.4,77.4233423364391,-1.02e+00,77.4,-1.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F7,Elongation MA,6,366,69.3,72.33069978935424,-3.03e+00,72.3,-3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F8,Elongation MA,7,367,71.2,68.21513627019934,2.98e+00,68.2,+3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F10,Elongation MA,9,369,72.1,73.06654858770348,-9.67e-01,73.1,-1.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F11,Elongation MA,10,370,69.2,66.1530246275682,3.05e+00,66.2,+3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F12,Elongation MA,11,371,73.5,74.46091122435392,-9.61e-01,74.5,-1.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F16,Elongation MA,15,375,71,68.9767297037658,2.02e+00,69,+2.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F18,Elongation MA,17,377,73.3,75.25031378767089,-1.95e+00,75.3,-2.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F19,Elongation MA,18,378,74.3,64.32070428747848,9.98e+00,64.3,+10.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F20,Elongation MA,19,379,75.7,78.6798795412274,-2.98e+00,78.7,-3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F21,Elongation MA,20,380,74.6,85.62230572469684,-1.10e+01,85.6,-11.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F22,Elongation MA,21,381,75.3,78.29700254703988,-3.00e+00,78.3,-3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F23,Elongation MA,22,382,75.9,71.92114002495296,3.98e+00,71.9,+4.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F25,Elongation MA,24,384,72.3,68.32007610743305,3.98e+00,68.3,+4.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F26,Elongation MA,25,385,72.9,82.8893273024793,-9.99e+00,82.9,-10.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F27,Elongation MA,26,386,72.2,78.20352201676064,-6.00e+00,78.2,-6.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F28,Elongation MA,27,387,76.4,77.43672889967623,-1.04e+00,77.4,-1.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F33,Elongation MA,32,392,74.7,70.64995041678908,4.05e+00,70.6,+4.10
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F35,Elongation MA,34,394,72,68.95627206562837,3.04e+00,69,+3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F36,Elongation MA,35,395,71.5,72.45051332972204,-9.51e-01,72.5,-1.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F37,Elongation MA,36,396,75,65.00567957913695,9.99e+00,65,+10.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F38,Elongation MA,37,397,73.5,76.53800287923042,-3.04e+00,76.5,-3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F40,Elongation MA,39,399,74,76.99580166822084,-3.00e+00,77,-3.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F41,Elongation MA,40,400,72.8,74.84824320858299,-2.05e+00,74.8,-2.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F42,Elongation MA,41,401,74,75.97143527689705,-1.97e+00,76,-2.00
+V5,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,F44,Elongation MA,43,403,71.4,68.3986780715852,3.00e+00,68.4,+3.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G2,Normal MA,1,406,76.1,78.14368226014142,-2.04e+00,78.1,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G4,Normal MA,3,408,68.8,78.80775359070573,-1.00e+01,78.8,-10.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G6,Normal MA,5,410,74.4,78.37058375746855,-3.97e+00,78.4,-4.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G7,Normal MA,6,411,68.1,73.13473534021823,-5.03e+00,73.1,-5.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G8,Normal MA,7,412,67.2,69.2159203552596,-2.02e+00,69.2,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G10,Normal MA,9,414,71.3,73.27744497951947,-1.98e+00,73.3,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G11,Normal MA,10,415,68.6,76.592756842605,-7.99e+00,76.6,-8.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G13,Normal MA,12,417,68.8,69.79606791755738,-9.96e-01,69.8,-1.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G15,Normal MA,14,419,71,67.01703349237265,3.98e+00,67,+4.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G20,Normal MA,19,424,73.6,75.55667597032618,-1.96e+00,75.6,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G22,Normal MA,21,426,72.6,81.57007725140188,-8.97e+00,81.6,-9.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G24,Normal MA,23,428,74.5,81.52246885862093,-7.02e+00,81.5,-7.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G26,Normal MA,25,430,72.1,75.1327351887478,-3.03e+00,75.1,-3.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G29,Normal MA,28,433,67.5,75.46965397824376,-7.97e+00,75.5,-8.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G30,Normal MA,29,434,73.6,61.56989193625881,1.20e+01,61.6,+12.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G33,Normal MA,32,437,72.5,74.50922248519907,-2.01e+00,74.5,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G34,Normal MA,33,438,67.9,79.85100640424258,-1.20e+01,79.9,-12.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G36,Normal MA,35,440,69.6,76.56161502320397,-6.96e+00,76.6,-7.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G37,Normal MA,36,441,72.2,75.22770051763057,-3.03e+00,75.2,-3.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G39,Normal MA,38,443,72.5,74.48733497897653,-1.99e+00,74.5,-2.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G41,Normal MA,40,445,71.1,80.08133448322978,-8.98e+00,80.1,-9.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G43,Normal MA,42,447,65.7,80.67999828639147,-1.50e+01,80.7,-15.00
+V6,Raw Data---Vertical discrepancy.xlsx,Vertical discrepancy,G45,Normal MA,44,449,70.4,75.4471668335911,-5.05e+00,75.4,-5.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B2,Elongation SP,1,674,10.6,13.622808430281264,-3.02e+00,13.6,-3.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B3,Elongation SP,2,660,9.3,12.363264758814056,-3.06e+00,12.4,-3.10
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B4,Elongation SP,3,653,9.6,11.61943682479469,-2.02e+00,11.6,-2.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B5,Elongation SP,4,675,9.8,9.864995061506654,-6.50e-02,9.9,-0.10
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B7,Elongation SP,6,652,9.5,9.598145550373502,-9.81e-02,9.6,-0.10
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B11,Elongation SP,10,670,8.7,8.783190299741724,-8.32e-02,8.8,-0.10
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B42,Elongation SP,41,655,3.9,2.8689608851785753,1.03e+00,2.9,+1.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B43,Elongation SP,42,642,4.6,2.613887747225398,1.99e+00,2.6,+2.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B44,Elongation SP,43,637,4.2,2.169608316581626,2.03e+00,2.2,+2.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B45,Elongation SP,44,638,3.6,1.5672604027250419,2.03e+00,1.6,+2.00
+T1,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,B46,Elongation SP,45,661,4,0.9652388715079159,3.03e+00,1,+3.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C34,Normal SP,33,680,4.3,3.3359745503021276,9.64e-01,3.3,+1.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C35,Normal SP,34,719,4.1,3.126836962947977,9.73e-01,3.1,+1.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C36,Normal SP,35,699,4.1,3.0932094737413287,1.01e+00,3.1,+1.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C42,Normal SP,41,678,4.4,2.380905194707478,2.02e+00,2.4,+2.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C43,Normal SP,42,714,4.3,2.2502663670913536,2.05e+00,2.3,+2.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C44,Normal SP,43,695,4.2,2.2065271702485716,1.99e+00,2.2,+2.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C45,Normal SP,44,710,4.2,2.1516080211777115,2.05e+00,2.2,+2.00
+T2,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,C46,Normal SP,45,708,3.9,1.9411525749268783,1.96e+00,1.9,+2.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D2,Elongation MB,1,751,11.8,10.840076919288165,9.60e-01,10.8,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D3,Elongation MB,2,739,11.6,10.649916025539316,9.50e-01,10.6,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D5,Elongation MB,4,754,9.8,9.305988653766773,4.94e-01,9.3,+0.50
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D6,Elongation MB,5,764,9.7,9.098033073089255,6.02e-01,9.1,+0.60
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D7,Elongation MB,6,728,9.7,9.01806815107343,6.82e-01,9,+0.70
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D8,Elongation MB,7,765,9.4,8.896806019038234,5.03e-01,8.9,+0.50
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D9,Elongation MB,8,757,8.9,8.745479278730848,1.55e-01,8.7,+0.20
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D10,Elongation MB,9,746,8.9,8.685556181533443,2.14e-01,8.7,+0.20
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D11,Elongation MB,10,763,9,8.044031904945756,9.56e-01,8,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D12,Elongation MB,11,760,8.9,7.907230660362248,9.93e-01,7.9,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D13,Elongation MB,12,747,8.9,7.87765623719685,1.02e+00,7.9,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D17,Elongation MB,16,724,8.7,7.738312447773386,9.62e-01,7.7,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D32,Elongation MB,31,723,6.8,5.8373549182668985,9.63e-01,5.8,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D35,Elongation MB,34,753,6.4,5.368177112401867,1.03e+00,5.4,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D40,Elongation MB,39,744,5.7,4.74164202358794,9.58e-01,4.7,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D41,Elongation MB,40,758,5.7,4.656604358000491,1.04e+00,4.7,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D42,Elongation MB,41,735,5.6,4.582414912936498,1.02e+00,4.6,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D43,Elongation MB,42,742,5.3,4.325232153386745,9.75e-01,4.3,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D44,Elongation MB,43,749,5.2,4.215022793054957,9.85e-01,4.2,+1.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D45,Elongation MB,44,759,5.6,3.627842882382549,1.97e+00,3.6,+2.00
+T3,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,D46,Elongation MB,45,733,5.3,1.3323319673079963,3.97e+00,1.3,+4.00
+T5,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,F2,Elongation MA,1,8,16.1,17.088152655341815,-9.88e-01,17.1,-1.00
+T5,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,F44,Elongation MA,43,39,5.4,4.392360594751136,1.01e+00,4.4,+1.00
+T5,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,F45,Elongation MA,44,2,5.1,3.078767533591239,2.02e+00,3.1,+2.00
+T5,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,F46,Elongation MA,45,34,5.4,1.4337180112122514,3.97e+00,1.4,+4.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G34,Normal MA,33,67,5.7,4.718475590576339,9.82e-01,4.7,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G35,Normal MA,34,74,5.7,4.664361832237101,1.04e+00,4.7,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G36,Normal MA,35,56,5.7,4.652801806991165,1.05e+00,4.7,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G37,Normal MA,36,84,5.6,4.569281704761093,1.03e+00,4.6,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G38,Normal MA,37,50,5.4,4.427233227227081,9.73e-01,4.4,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G39,Normal MA,38,68,6,3.9522038400320327,2.05e+00,4,+2.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G40,Normal MA,39,60,4.9,3.8862456918746346,1.01e+00,3.9,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G41,Normal MA,40,53,4.8,3.8275982204317742,9.72e-01,3.8,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G42,Normal MA,41,89,4.7,3.701974564443092,9.98e-01,3.7,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G43,Normal MA,42,52,5,3.58611909532302,1.41e+00,3.6,+1.40
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G44,Normal MA,43,75,4.1,3.1345544735869773,9.65e-01,3.1,+1.00
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G45,Normal MA,44,76,4.9,3.086297779780404,1.81e+00,3.1,+1.80
+T6,Raw Data---Transversal discrepancy.xlsx,Transversal Discrepancy,G46,Normal MA,45,66,4.9,2.920183254469737,1.98e+00,2.9,+2.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B2,Post surgical Normal SP,1,42,3325.6,3425.649280441445,-1.00e+02,3425.6,-100.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B6,Post surgical Normal SP,5,5,3516.5,3116.5392237019973,4.00e+02,3116.5,+400.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B7,Post surgical Normal SP,6,6,3482.6,3282.61751576192,2.00e+02,3282.6,+200.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B9,Post surgical Normal SP,8,8,3644.9,4044.8954185478938,-4.00e+02,4044.9,-400.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B11,Post surgical Normal SP,10,9,3491.2,3891.193035678127,-4.00e+02,3891.2,-400.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B12,Post surgical Normal SP,11,11,3541.6,3941.6354586030525,-4.00e+02,3941.6,-400.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B14,Post surgical Normal SP,13,13,3353.5,3353.0195740939653,4.80e-01,3353,+0.50
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B15,Post surgical Normal SP,14,2,3835.8,2935.8190964093064,9.00e+02,2935.8,+900.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B16,Post surgical Normal SP,15,0,3767.2,3467.156756513759,3.00e+02,3467.2,+300.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B21,Post surgical Normal SP,20,17,3648.8,3648.0425454792385,7.57e-01,3648,+0.80
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B24,Post surgical Normal SP,23,10,3308.5,3108.5214813702614,2.00e+02,3108.5,+200.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B26,Post surgical Normal SP,25,21,3235.6,3135.5774846898435,1.00e+02,3135.6,+100.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B28,Post surgical Normal SP,27,23,3574.7,3674.7447049412976,-1.00e+02,3674.7,-100.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B34,Post surgical Normal SP,33,36,3326.8,3426.7862024966776,-1.00e+02,3426.8,-100.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B38,Post surgical Normal SP,37,7,3530.1,3430.0986486423435,1.00e+02,3430.1,+100.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B43,Post surgical Normal SP,42,38,3425.4,3625.356722618093,-2.00e+02,3625.4,-200.00
+P1,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,B45,Post surgical Normal SP,44,43,3124.4,3424.4431333611114,-3.00e+02,3424.4,-300.00
+P2,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,C16,Post surgical Elongation SP,15,45,3459.4,3458.9897407607464,4.10e-01,3459,+0.40
+P2,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,C35,Post surgical Elongation SP,34,46,3432.3,3432.0241961581924,2.76e-01,3432,+0.30
+P2,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,C36,Post surgical Elongation SP,35,74,3312.3,3312.030152686425,2.70e-01,3312,+0.30
+P2,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,C44,Post surgical Elongation SP,43,86,3632.6,3632.0176330145364,5.82e-01,3632,+0.60
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F2,post surgical normal MA,1,222,1836.9,2136.935829378156,-3.00e+02,2136.9,-300.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F4,post surgical normal MA,3,183,1923,1823.0226122071906,1.00e+02,1823,+100.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F7,post surgical normal MA,6,186,1866.5,1666.4722633469585,2.00e+02,1666.5,+200.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F15,post surgical normal MA,14,182,1820.3,1720.258124013268,1.00e+02,1720.3,+100.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F16,post surgical normal MA,15,180,1817.7,1617.661105825849,2.00e+02,1617.7,+200.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F27,post surgical normal MA,26,202,1979.8,2079.844366226205,-1.00e+02,2079.8,-100.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F31,post surgical normal MA,30,206,1842.3,1942.2812648110767,-1.00e+02,1942.3,-100.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F39,post surgical normal MA,38,211,2026.4,2226.420718932636,-2.00e+02,2226.4,-200.00
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F43,post surgical normal MA,42,218,1749.4,2196.014502884819,-4.47e+02,2196,-446.60
+P5,Raw Data---volume measurement.xlsx,Postsurgical volume measurement,F45,post surgical normal MA,44,223,1744.1,1844.0747098073641,-1.00e+02,1844.1,-100.00
